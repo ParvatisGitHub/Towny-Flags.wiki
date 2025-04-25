@@ -1,4 +1,4 @@
-**This plugin depends on Towny, Dynmap, and Dynmap-Towny.**
+**This plugin depends on Towny for ascii art in game. Dynmap, and Dynmap-Towny are soft depends for the webview**
 
 On the first launch the config.yml and flag-images folder will generate in /plugins/Towny-Flags/  
 
