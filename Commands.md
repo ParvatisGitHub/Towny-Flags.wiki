@@ -4,10 +4,15 @@ Lists your current town flag
 ## /town flag list
 Lists all available flags you can set your town flag to
 ## /town flag remove
-Removes your town flag, set required permission in [Config](https://github.com/ParvatisGitHub/Towny-Flags/wiki/Config)
+Removes your town flag, set required role in [Config](https://github.com/ParvatisGitHub/Towny-Flags/wiki/Config)
 ## /town flag set
-Sets your town flag, set required permission in [Config](https://github.com/ParvatisGitHub/Towny-Flags/wiki/Config)  <br/>
+Sets your town flag, set required role in [Config](https://github.com/ParvatisGitHub/Towny-Flags/wiki/Config)  <br/>
 Usage: `/town flag set <imagename>`
+## /town flag view
+Shows your town flag in chat through ascii art <br/>
+## /town flag preview
+shows a preview of different flags through ascii art<br/>
+Usage: `/town flag preview <imagename>`
 # Nation Commands
 ## /nation flag info
 Lists your current nation flag
@@ -18,6 +23,11 @@ Removes your Nation flag, set required permission in [Config](https://github.com
 ## /nation flag set
 Sets your Nation flag, set required permission in [Config](https://github.com/ParvatisGitHub/Towny-Flags/wiki/Config) <br/> 
 Usage: `/nation flag set <imagename>`
+## /nation flag view
+Shows your nation flag in chat through ascii art <br/>
+## /nation flag preview
+shows a preview of different flags through ascii art<br/>
+Usage: `/nation flag preview <imagename>`
 # Admin Commands
 ## /townyadmin flag remove
 Admin Command to remove a town or nations flag<br/>
