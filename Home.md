@@ -4,6 +4,8 @@ Check out [Commands](https://github.com/ParvatisGitHub/Towny-Flags/wiki/Commands
 
 Check out [How To Use](https://github.com/ParvatisGitHub/Towny-Flags/wiki/How-to-use) and [Config](https://github.com/ParvatisGitHub/Towny-Flags/wiki/Config) for help setting up the plugin
 
+See [Permissions](https://github.com/ParvatisGitHub/Towny-Flags/wiki/Permissions) to set perms for each command ;v
+
 `*****************************************************************************`<br/>
 `**      //\\                                                               **`<br/>
 `**      \\//                                                               **`<br/>
