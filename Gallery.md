@@ -6,7 +6,7 @@
 ![Hover View Checkered](https://github.com/ParvatisGitHub/Towny-Flags/blob/main/gallery/checkered.png)
 ## Hover View (Sunburst Flag)
 ![Hover View Sunburst](https://github.com/ParvatisGitHub/Towny-Flags/blob/main/gallery/sunburst.png)
-### Webmap View (Checkered Flag)
+## Webmap View (Checkered Flag)
 ![Web Map View Checkered](https://github.com/ParvatisGitHub/Towny-Flags/blob/main/gallery/webmap.png)
 ## Default Flag Images
 ### Blue
